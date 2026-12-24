@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello there, I'm NovaPalmer
 
-<!--
-**NovaPalmer/NovaPalmer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. Runs on caffeine and curiosity.
 
-Here are some ideas to get you started:
+**Off the clock:** I still keep a TODO.txt.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** TypeScript, React & Node.js, TypeScript, Lua, TypeScript & React, OCaml, SQL
+
+**Who am I:** Computer science student · Go & PostgreSQL.
+
+**What I'm up to:** Building a tiny web service; Learning Elixir and Elixir.
+
+**Beyond code:** Big on astronomy. Collecting hobbies faster than time.
+
+Always happy to talk shop.
